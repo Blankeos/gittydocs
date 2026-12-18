@@ -1,5 +1,13 @@
 # gittydocs
 
+## 0.0.8
+
+### Patch Changes
+
+- [#11](https://github.com/Blankeos/gittydocs/pull/11) [`933889c`](https://github.com/Blankeos/gittydocs/commit/933889c28b62fbbe0fdb23be44ae7eeb3f462ff7) Thanks [@Blankeos](https://github.com/Blankeos)! - fix: tables fit the page, no more sideways scroll
+
+  A simple two-column table now fills the page and wraps its text, on phones too. Sideways scrolling is back to being a fallback for tables with too many columns to fit.
+
 ## 0.0.7
 
 ### Patch Changes
