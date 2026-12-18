@@ -249,21 +249,29 @@
   background-color: color-mix(in oklch, var(--foreground) 38%, transparent);
 }
 
+/* Fill the column and let cells wrap; a table whose cells can't fit (many columns) still grows past 100% and scrolls. */
 .prose .table-scroll table {
-  width: max-content;
-  min-width: 100%;
+  width: 100%;
   border-collapse: collapse;
   margin: 0;
 }
 
 .prose th,
 .prose td {
-  min-width: 8rem;
+  min-width: 5rem;
   max-width: 28rem;
   padding: 0.75em 1em;
   border: 1px solid var(--border);
   vertical-align: top;
   overflow-wrap: break-word;
+}
+
+/* Wider columns where there's room: a many-column table scrolls rather than squeezing code. */
+@media (min-width: 48rem) {
+  .prose th,
+  .prose td {
+    min-width: 7rem;
+  }
 }
 
 .prose :is(th, td) code {
