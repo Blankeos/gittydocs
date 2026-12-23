@@ -1,5 +1,13 @@
 # gittydocs
 
+## 0.0.9
+
+### Patch Changes
+
+- [#13](https://github.com/Blankeos/gittydocs/pull/13) [`3ca16a6`](https://github.com/Blankeos/gittydocs/commit/3ca16a664fa5a80981e04c019a891950cfbc3d7b) Thanks [@Blankeos](https://github.com/Blankeos)! - fix: `gittydocs build` and `dev` work again
+
+  Fresh installs crashed with "vike-solid requires vike version >=0.5.0". gittydocs now runs on Vike 0.5, so new sites and CI builds go through again.
+
 ## 0.0.8
 
 ### Patch Changes
