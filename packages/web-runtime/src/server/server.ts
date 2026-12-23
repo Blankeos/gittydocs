@@ -5,11 +5,11 @@ import { privateEnv } from "@/env.private"
 
 const app = new Hono()
 
+vike(app)
+
 app.get("/up", async (c) => {
   return c.newResponse("🟢 UP", { status: 200 })
 })
-
-vike(app)
 
 export default {
   fetch: app.fetch,
